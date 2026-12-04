@@ -1,0 +1,86 @@
+---
+title: "Cytochrome c Phylogenetic Analysis"
+author: "Layla Mehdiyev"
+date: "2026-12-04"
+output: html_document
+---
+
+## Objective
+
+The purpose of this exercise is to compare cytochrome c protein sequences across different species and construct a phylogenetic tree to examine their evolutionary relationships.
+
+## Question 1: Predicted Clades
+
+I predict that humans and macaques will group together because they are both primates. Horses and donkeys should also group closely together. Birds and reptiles should share closer evolutionary relationships with each other than with mammals. Yeast is expected to be the most divergent organism because it is a fungus rather than an animal.
+
+## Step 3: Species and Accession Numbers
+
+| Species | Accession Number |
+|---|---|
+| Human | NP_061820.1 |
+| Rhesus macaque | XP_028701781.1 |
+| Dog | NP_001183974.1 |
+| Horse | NP_001157486.2 |
+| Donkey | XP_014694487.1 |
+| Pig | NP_001123442.1 |
+| Rabbit | XP_002713768.1 |
+| Kangaroo | Provided in tutorial |
+| Pigeon | XP_064907420.1 |
+| Duck | XP_027303674.1 |
+| Chicken | NP_001072946.1 |
+| Penguin | XP_009324002.1 |
+| Turtle | XP_005290933.1 |
+| Snake 1 (Crotalus tigris) | XP_039197993.1 |
+| Snake 2 (Erythrolamprus reginae) | XP_070593559.1 |
+| Yeast | NP_012582.1 |
+
+The original protein sequences were saved in seqdump.txt. I created a second file called seqdump_with_names.txt, replacing the original headers with common species names to make the alignment and phylogenetic tree easier to interpret.
+
+## Multiple Sequence Alignment
+
+Clustal Omega was used to align 16 cytochrome c protein sequences, resulting in an alignment of 110 positions.
+
+![Cytochrome c multiple sequence alignment](cytochrome_alignment.png)
+
+### Question 4a
+
+Substitutions appear throughout the alignment, but some regions are highly conserved across species. This suggests that these regions are important for the structure and function of cytochrome c.
+
+### Question 4b
+
+Humans and macaques appear highly similar, as do ducks and penguins. Yeast appears to be the most divergent organism. These observations generally support my initial predictions.
+
+## Question 5: Phylogenetic Analysis
+
+### 5a. Character-based or distance-based?
+
+Maximum likelihood is a character-based method because it examines individual amino acid positions in the alignment to determine the most likely evolutionary tree.
+
+### 5b. What is the LG model?
+
+The LG model, developed by Le and Gascuel in 2008, is an amino acid substitution model that estimates how likely one amino acid is to change into another over evolutionary time.
+
+### 5c. How might the choice of model affect your tree?
+
+Different models assume different rates of amino acid substitutions. Therefore, the choice of model can affect the branching patterns, branch lengths, and potentially the bootstrap support of the phylogenetic tree.
+
+## Question 6: Phylogenetic Tree
+
+![Cytochrome c phylogenetic tree](cytochrome_tree.png)
+
+## Question 7: Interpretation of Results
+
+Some of the results matched what I originally predicted. For example, horses and donkeys grouped together with a bootstrap value of 84%, which makes sense considering how closely related they are.
+
+Yeast was placed as the outgroup since it is a fungus and is more distantly related to the other species.
+
+I noticed that many of the other branches had low bootstrap values, meaning that there was not much support for those groupings. This may be because cytochrome c is a highly conserved protein, so there are not many differences between the sequences.
+
+When comparing my tree to the cartoon tree from slide 6, I noticed some similarities, such as horses and donkeys grouping together, as well as humans and macaques. However, some of the branching patterns were different, especially for the snakes and mammals. Many of these relationships had low bootstrap values, which could explain why my tree did not completely match the tree shown in class.
+
+Overall, the tree showed some of the evolutionary relationships I expected, but comparing more proteins could help us better understand how these species are related.
+
+
+
+
+
