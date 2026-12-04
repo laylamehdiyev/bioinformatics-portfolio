@@ -1,7 +1,8 @@
 # Phylogenetics Assignment
-
 **Name:** Layla Mehdiyev
+
 **Course:** BIOL 2406 - Introduction to Bioinformatics
+
 **Semester:** Fall 2026
 
 ## About This Portfolio
